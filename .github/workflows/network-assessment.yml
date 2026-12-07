@@ -1,0 +1,27 @@
+name: Test Network Assessment catalog
+
+on:
+  pull_request:
+    paths:
+      - .grok-plugin/**
+      - catalog.json
+      - plugins/network-assessment/**
+      - .github/workflows/network-assessment.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - uses: oven-sh/setup-bun@v2
+      - name: Verify catalog entry and CLI smoke check
+        run: sh plugins/network-assessment/verify.sh
+      - name: Run standalone plugin tests
+        working-directory: plugins/network-assessment
+        run: bun test test

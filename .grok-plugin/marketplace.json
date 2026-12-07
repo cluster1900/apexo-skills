@@ -29,6 +29,19 @@
         "sha": "b9fdaf2b415b0a09221ff1af7e5203d233a44c67",
         "path": "computer-use"
       }
+    },
+    {
+      "name": "network-assessment",
+      "version": "0.1.0",
+      "description": "Read-only local network, intranet, extranet, VPN/ZTNA, DNS, and proxy assessment tools and skill for Dev/Ops.",
+      "category": "development",
+      "author": {
+        "name": "Apexo"
+      },
+      "homepage": "https://github.com/cluster1900/apexo-skills/tree/main/plugins/network-assessment",
+      "source": {
+        "path": "plugins/network-assessment"
+      }
     }
   ]
 }

@@ -19,6 +19,7 @@
 | Plugin | Version | Platform | Installation |
 | --- | --- | --- | --- |
 | [Computer Use](plugins/computer-use/README.md) | `0.1.1` | macOS 13+, Apple Silicon or Intel | Search for `computer-use` in the Apexo Plugins catalog and choose **Install** or **Update**. |
+| [Network Assessment](plugins/network-assessment/README.md) | `0.1.0` | macOS, Linux, Windows (Bun or Node ≥ 18) | Search for `network-assessment` in the Apexo Plugins catalog (Desktop or `/plugins` in CLI) and choose **Install**. |
 
 ### How to Install Skills
 
@@ -76,6 +77,7 @@ Each skill lives under `skills/<skill-name>/` and should include:
 | 插件 | 版本 | 平台 | 安装 |
 | --- | --- | --- | --- |
 | [Computer Use](plugins/computer-use/README.md) | `0.1.1` | macOS 13+，Apple 芯片或 Intel | 在 Apexo 插件面板搜索 `computer-use`，选择「安装」或「更新」。 |
+| [Network Assessment](plugins/network-assessment/README.md) | `0.1.0` | macOS、Linux、Windows（Bun 或 Node ≥ 18） | 在 Apexo 插件市场（Desktop 或 CLI `/plugins`）搜索 `network-assessment`，点击「安装」即可。 |
 
 ### 通用安装方式
 
