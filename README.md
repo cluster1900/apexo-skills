@@ -113,4 +113,4 @@ Each skill lives under `skills/<skill-name>/` and should include:
 
 ## License
 
-[MIT License](skills/cn-tender-review/LICENSE)
+[MITNC-1.0](LICENSE)
